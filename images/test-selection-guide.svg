@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">A starting guide to selecting a statistical method</title>
+  <desc id="desc">Four cards connect the type of question and data to methods demonstrated in this repository: categorical counts, one sample, multiple groups, and paired observations or relationships.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#eef2ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#172554" flood-opacity=".10"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="760" rx="28" fill="url(#background)"/>
+  <text x="600" y="72" text-anchor="middle" fill="#172554" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">Start with the question and data</text>
+  <text x="600" y="108" text-anchor="middle" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="18">A practical map to methods included in these R examples</text>
+  <g filter="url(#shadow)">
+    <rect x="64" y="155" width="510" height="240" rx="22" fill="#ffffff"/>
+    <rect x="626" y="155" width="510" height="240" rx="22" fill="#ffffff"/>
+    <rect x="64" y="425" width="510" height="240" rx="22" fill="#ffffff"/>
+    <rect x="626" y="425" width="510" height="240" rx="22" fill="#ffffff"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="92" y="184" width="10" height="42" rx="5" fill="#2563eb"/>
+    <text x="121" y="212" fill="#1e3a8a" font-size="24" font-weight="700">Categorical counts</text>
+    <text x="96" y="260" fill="#334155" font-size="18">One variable vs expected proportions?</text>
+    <text x="96" y="292" fill="#0f766e" font-size="17" font-weight="700">Chi-square goodness-of-fit</text>
+    <text x="96" y="333" fill="#334155" font-size="18">Association between two categories?</text>
+    <text x="96" y="365" fill="#0f766e" font-size="17" font-weight="700">Chi-square test of independence</text>
+
+    <rect x="654" y="184" width="10" height="42" rx="5" fill="#7c3aed"/>
+    <text x="683" y="212" fill="#4c1d95" font-size="24" font-weight="700">One sample</text>
+    <text x="658" y="260" fill="#334155" font-size="18">A mean with known population SD?</text>
+    <text x="658" y="292" fill="#0f766e" font-size="17" font-weight="700">One-sample z-test</text>
+    <text x="658" y="333" fill="#334155" font-size="18">A mean with SD estimated from data?</text>
+    <text x="658" y="365" fill="#0f766e" font-size="17" font-weight="700">One-sample t-test</text>
+
+    <rect x="92" y="454" width="10" height="42" rx="5" fill="#ea580c"/>
+    <text x="121" y="482" fill="#9a3412" font-size="24" font-weight="700">Several groups</text>
+    <text x="96" y="530" fill="#334155" font-size="18">Compare means under model assumptions?</text>
+    <text x="96" y="562" fill="#0f766e" font-size="17" font-weight="700">One-way ANOVA</text>
+    <text x="96" y="603" fill="#334155" font-size="18">Rank-based comparison across groups?</text>
+    <text x="96" y="635" fill="#0f766e" font-size="17" font-weight="700">Kruskal-Wallis test</text>
+
+    <rect x="654" y="454" width="10" height="42" rx="5" fill="#059669"/>
+    <text x="683" y="482" fill="#065f46" font-size="24" font-weight="700">Paired data or relationship</text>
+    <text x="658" y="530" fill="#334155" font-size="18">Paired numerical measurements?</text>
+    <text x="658" y="562" fill="#0f766e" font-size="17" font-weight="700">Paired t-test or sign test</text>
+    <text x="658" y="603" fill="#334155" font-size="18">Compare two independent ranked samples?</text>
+    <text x="658" y="635" fill="#0f766e" font-size="17" font-weight="700">Wilcoxon rank-sum test</text>
+  </g>
+  <text x="600" y="712" text-anchor="middle" fill="#64748b" font-family="Arial, Helvetica, sans-serif" font-size="16">Always check the study design, assumptions, and interpretation before choosing a test.</text>
+</svg>

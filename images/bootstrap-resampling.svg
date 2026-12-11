@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
+  <title id="title">How percentile bootstrap resampling works</title>
+  <desc id="desc">A sample is repeatedly drawn with replacement, a statistic is calculated for each resample, and the percentile distribution is used to form an interval estimate.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#f0fdf4"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0f172a" flood-opacity=".09"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="540" rx="28" fill="url(#bg)"/>
+  <text x="600" y="68" text-anchor="middle" fill="#14532d" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">Bootstrap: resample, summarize, quantify</text>
+  <g filter="url(#shadow)" font-family="Arial, Helvetica, sans-serif">
+    <rect x="58" y="118" width="310" height="310" rx="22" fill="#ffffff"/>
+    <rect x="445" y="118" width="310" height="310" rx="22" fill="#ffffff"/>
+    <rect x="832" y="118" width="310" height="310" rx="22" fill="#ffffff"/>
+  </g>
+  <g stroke="#64748b" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="376" y1="270" x2="433" y2="270"/>
+    <line x1="763" y1="270" x2="820" y2="270"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="213" y="160" text-anchor="middle" fill="#166534" font-size="21" font-weight="700">1 · Start with the sample</text>
+    <text x="213" y="190" text-anchor="middle" fill="#64748b" font-size="15">Observed values from the example</text>
+    <g font-size="17" font-weight="700" text-anchor="middle">
+      <rect x="88" y="222" width="42" height="42" rx="10" fill="#dbeafe"/><text x="109" y="249" fill="#1e40af">3</text>
+      <rect x="136" y="222" width="42" height="42" rx="10" fill="#dcfce7"/><text x="157" y="249" fill="#166534">4</text>
+      <rect x="184" y="222" width="42" height="42" rx="10" fill="#fef3c7"/><text x="205" y="249" fill="#92400e">7</text>
+      <rect x="232" y="222" width="42" height="42" rx="10" fill="#ede9fe"/><text x="253" y="249" fill="#5b21b6">3</text>
+      <rect x="280" y="222" width="42" height="42" rx="10" fill="#fce7f3"/><text x="301" y="249" fill="#9d174d">8</text>
+      <rect x="88" y="278" width="42" height="42" rx="10" fill="#e0f2fe"/><text x="109" y="305" fill="#075985">5</text>
+      <rect x="136" y="278" width="42" height="42" rx="10" fill="#ffedd5"/><text x="157" y="305" fill="#9a3412">9</text>
+      <rect x="184" y="278" width="42" height="42" rx="10" fill="#f1f5f9"/><text x="205" y="305" fill="#334155">2</text>
+      <rect x="232" y="278" width="42" height="42" rx="10" fill="#fce7f3"/><text x="253" y="305" fill="#9d174d">8</text>
+      <rect x="280" y="278" width="42" height="42" rx="10" fill="#dcfce7"/><text x="301" y="305" fill="#166534">4</text>
+    </g>
+    <text x="213" y="360" text-anchor="middle" fill="#475569" font-size="15">Keep the sample size the same</text>
+    <text x="213" y="384" text-anchor="middle" fill="#475569" font-size="15">in each resample.</text>
+
+    <text x="600" y="160" text-anchor="middle" fill="#166534" font-size="21" font-weight="700">2 · Sample with replacement</text>
+    <text x="600" y="190" text-anchor="middle" fill="#64748b" font-size="15">Repeat many times; duplicates are allowed</text>
+    <g font-size="17" font-weight="700" text-anchor="middle">
+      <rect x="465" y="222" width="42" height="42" rx="10" fill="#dbeafe"/><text x="486" y="249" fill="#1e40af">3</text>
+      <rect x="519" y="222" width="42" height="42" rx="10" fill="#dbeafe"/><text x="540" y="249" fill="#1e40af">3</text>
+      <rect x="573" y="222" width="42" height="42" rx="10" fill="#fef3c7"/><text x="594" y="249" fill="#92400e">7</text>
+      <rect x="627" y="222" width="42" height="42" rx="10" fill="#dcfce7"/><text x="648" y="249" fill="#166534">4</text>
+      <rect x="681" y="222" width="42" height="42" rx="10" fill="#e0f2fe"/><text x="702" y="249" fill="#075985">5</text>
+      <rect x="465" y="278" width="42" height="42" rx="10" fill="#fce7f3"/><text x="486" y="305" fill="#9d174d">8</text>
+      <rect x="519" y="278" width="42" height="42" rx="10" fill="#fce7f3"/><text x="540" y="305" fill="#9d174d">8</text>
+      <rect x="573" y="278" width="42" height="42" rx="10" fill="#ffedd5"/><text x="594" y="305" fill="#9a3412">9</text>
+      <rect x="627" y="278" width="42" height="42" rx="10" fill="#f1f5f9"/><text x="648" y="305" fill="#334155">2</text>
+      <rect x="681" y="278" width="42" height="42" rx="10" fill="#dcfce7"/><text x="702" y="305" fill="#166534">4</text>
+    </g>
+    <text x="600" y="360" text-anchor="middle" fill="#475569" font-size="15">Calculate the statistic (here, the mean)</text>
+    <text x="600" y="384" text-anchor="middle" fill="#475569" font-size="15">for each of many resamples.</text>
+
+    <text x="987" y="160" text-anchor="middle" fill="#166534" font-size="21" font-weight="700">3 · Use the statistic distribution</text>
+    <text x="987" y="190" text-anchor="middle" fill="#64748b" font-size="15">Bootstrap means form an empirical distribution</text>
+    <line x1="882" y1="324" x2="1092" y2="324" stroke="#94a3b8" stroke-width="2"/>
+    <path d="M890 322 C913 321 919 313 931 292 C943 270 951 235 975 228 C997 221 1010 260 1024 286 C1035 307 1050 318 1084 322" fill="none" stroke="#0f766e" stroke-width="5"/>
+    <line x1="934" y1="238" x2="934" y2="331" stroke="#ea580c" stroke-width="3" stroke-dasharray="7 6"/>
+    <line x1="1040" y1="289" x2="1040" y2="331" stroke="#ea580c" stroke-width="3" stroke-dasharray="7 6"/>
+    <line x1="934" y1="342" x2="1040" y2="342" stroke="#ea580c" stroke-width="4"/>
+    <text x="987" y="372" text-anchor="middle" fill="#9a3412" font-size="14" font-weight="700">Percentile interval</text>
+    <text x="987" y="397" text-anchor="middle" fill="#64748b" font-size="13">Illustrative shape; not computed output</text>
+  </g>
+  <text x="600" y="486" text-anchor="middle" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="16">The bootstrap approximates sampling uncertainty; its reliability depends on the sample and resampling assumptions.</text>
+</svg>
